@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: rgb(165, 181, 172);
+}
+.wrapper{
+    width:420px;
+    background:purple;
+    color: #f9f7f7;
+    border-radius: 10px;
+}
+.wrapper h1{
+   font-size:36px;
+    text-align: center;
+    padding:20px 0;
+    border-bottom: 1px solid #fff;
+}
+.wrapper .signup-link a:hover{
+    text-decoration: underline;
+
+}
+.wrapper form{
+    padding:30px 20px;
+}
+.wrapper form .input-box{
+    position: relative;
+    width: 100%;
+    margin-top:20px;
+}
+.wrapper form .input-box input{
+    width: 100%;
+    padding:10px;
+    font-size:16px;
+    border:none;
+    outline:none;
+    border-radius: 5px;
+}
+.wrapper form .input-box i{
+    position: absolute;
+    top:50%;
+    right:15px;
+    transform: translateY(-50%);
+    font-size:20px;
+    color: #333;
+}
+.wrapper form .remember-forgot{
+    margin-top:20px;
+    font-size:14px;
+    display: flex;
+    justify-content: space-between;
+}
+.wrapper form .btn{
+    width: 100%;
+    padding:10px;
+    font-size:18px;
+    border:none;
+    outline:none;
+    border-radius: 5px;
+    background: #ffff;
+    color: rgb(252, 250, 252);
+    cursor: pointer;
+    margin-top:20px;
+    
+}
+.wrapper form .btn:hover{
+    background: #f2f2f2;
+}
+.wrapper .register-link{
+    text-align: center;
+    margin-top:20px;
+    font-size:14px;
+
+}
+.wrapper .register-link a{
+    color: #f9f7f7;
+    text-decoration: none;
+}
+.wrapper .register-link a:hover{
+    text-decoration: underline;
+}
+
+
+
